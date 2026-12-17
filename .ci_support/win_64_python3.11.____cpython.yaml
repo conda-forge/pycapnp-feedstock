@@ -1,15 +1,19 @@
 c_compiler:
-- vs2019
+- vs
+c_compiler_version:
+- '2022'
 c_stdlib:
 - vs
 capnproto:
-- 1.0.2
+- 1.6.1
 channel_sources:
 - conda-forge
 channel_targets:
 - conda-forge main
 cxx_compiler:
-- vs2019
+- vs
+cxx_compiler_version:
+- '2022'
 pin_run_as_build:
   python:
     min_pin: x.x
